@@ -8,4 +8,5 @@
 - [Time Difference](Time-Difference)
 - [Pluralization](Pluralization)
 - [List Joining](List-Joining)
+- [Text Truncation](Text-Truncation)
 
