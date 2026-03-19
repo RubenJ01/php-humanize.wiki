@@ -9,4 +9,5 @@
 - [Pluralization](Pluralization)
 - [List Joining](List-Joining)
 - [Text Truncation](Text-Truncation)
+- [Custom Formatters](Custom-Formatters)
 
