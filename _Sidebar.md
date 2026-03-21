@@ -5,6 +5,7 @@
 - [Ordinals](Ordinals)
 - [Numbers](Numbers)
 - [Duration](Duration)
+- [Date Formatting](Date-Formatting)
 - [Time Difference](Time-Difference)
 - [Pluralization](Pluralization)
 - [List Joining](List-Joining)
