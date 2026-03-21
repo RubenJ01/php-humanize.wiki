@@ -1,5 +1,21 @@
 # Numbers
 
+## Number Formatting
+
+Use `number()` to format values with locale-aware separators.
+
+```php
+use Rjds\PhpHumanize\Humanizer;
+
+$humanizer = new Humanizer();
+
+// 1,234,567.89
+echo $humanizer->number(1234567.89, 2);
+
+// 1.234.567,89
+echo $humanizer->number(1234567.89, 2, Humanizer::LOCALE_NL);
+```
+
 ## Number Abbreviation
 
 Use `abbreviate()` to shorten large numbers.
