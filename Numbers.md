@@ -16,6 +16,21 @@ echo $humanizer->number(1234567.89, 2);
 echo $humanizer->number(1234567.89, 2, Humanizer::LOCALE_NL);
 ```
 
+## Percentage Formatting
+
+Use `percentage()` to render fractions or direct percentage values with locale-aware separators.
+
+```php
+// 15.3%
+echo $humanizer->percentage(0.153, 1);
+
+// 15,3%
+echo $humanizer->percentage(0.153, 1, Humanizer::LOCALE_NL);
+
+// 15.3%
+echo $humanizer->percentage(15.3, 1, Humanizer::LOCALE_EN, false);
+```
+
 ## Number Abbreviation
 
 Use `abbreviate()` to shorten large numbers.
