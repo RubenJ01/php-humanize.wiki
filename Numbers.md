@@ -61,3 +61,8 @@ echo $humanizer->toWords(1000);
 echo $humanizer->toWords(1234567);
 ```
 
+## See also
+
+- [[Ordinals|Ordinals]]
+- [[File Size|File-Size]]
+- [[Data Rate|Data-Rate]]

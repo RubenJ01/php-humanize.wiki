@@ -16,3 +16,8 @@ echo $humanizer->fileSize(2147483648);
 echo $humanizer->fileSize(1536, 2);
 ```
 
+## See also
+
+- [[Data Rate|Data-Rate]]
+- [[Numbers|Numbers]]
+

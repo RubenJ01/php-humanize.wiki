@@ -24,3 +24,10 @@ use Rjds\PhpHumanize\Humanizer;
 $humanizer = new Humanizer();
 ```
 
+## Next
+
+- [[Home|Home]]
+- [[Numbers|Numbers]]
+- [[File Size|File-Size]]
+- [[Duration|Duration]]
+

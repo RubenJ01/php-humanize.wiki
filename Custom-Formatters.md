@@ -265,7 +265,7 @@ public function format(string $arg1, string $arg2): string { }
 
 ## See Also
 
-- [Time Difference](Time-Difference.md) - Built-in diffForHumans formatter
-- [File Size](File-Size.md) - Built-in fileSize formatter
-- [Numbers](Numbers.md) - Built-in number formatters
+- [[Time Difference|Time-Difference]] — built-in `diffForHumans()`
+- [[File Size|File-Size]] — built-in `fileSize()`
+- [[Numbers|Numbers]] — built-in numeric formatters
 
