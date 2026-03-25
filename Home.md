@@ -31,18 +31,16 @@ echo $h->truncate('The quick brown fox jumps over the lazy dog', 20); // "The qu
 
 ## What do you want to format?
 
-| Topic | Page |
-| --- | --- |
-| File sizes | [[File Size|File-Size]] |
-| Data rates | [[Data Rate|Data-Rate]] |
-| Ordinals | [[Ordinals|Ordinals]] |
-| Numbers | [[Numbers|Numbers]] |
-| Durations | [[Duration|Duration]] |
-| “x minutes ago” | [[Time Difference|Time-Difference]] |
-| Dates | [[Date Formatting|Date-Formatting]] |
-| Plurals | [[Pluralization|Pluralization]] |
-| Lists | [[List Joining|List-Joining]] |
-| Truncation | [[Text Truncation|Text-Truncation]] |
+- File sizes: [File Size](File-Size)
+- Data rates: [Data Rate](Data-Rate)
+- Ordinals: [Ordinals](Ordinals)
+- Numbers: [Numbers](Numbers)
+- Durations: [Duration](Duration)
+- “x minutes ago”: [Time Difference](Time-Difference)
+- Dates: [Date Formatting](Date-Formatting)
+- Plurals: [Pluralization](Pluralization)
+- Lists: [List Joining](List-Joining)
+- Truncation: [Text Truncation](Text-Truncation)
 
 ## Next steps
 
