@@ -19,4 +19,5 @@
 ## Extending
 
 - [[Custom Formatters|Custom-Formatters]]
+- [[Built-in Formatter Names|Built-in-Formatter-Names]]
 

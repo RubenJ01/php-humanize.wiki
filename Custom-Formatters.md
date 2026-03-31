@@ -2,6 +2,11 @@
 
 The library supports creating custom formatters without modifying the core library. This is useful for adding domain-specific formatting, building plugins, or extending functionality.
 
+## Choose your registration style
+
+- Use `register()` when you add formatters at runtime on an existing `Humanizer`.
+- Use `HumanizerFactory::create()` when you want one pre-configured instance with defaults and formatter overrides.
+
 ## Quick Start
 
 ```php
@@ -31,6 +36,64 @@ $humanizer->register('roman', new RomanNumeralFormatter());
 echo $humanizer->roman(42);           // "XLII"
 echo $humanizer->apply('roman', 100); // "C"
 ```
+
+## Factory-based registration (recommended for app setup)
+
+```php
+use Rjds\PhpHumanize\Formatter\FormatterInterface;
+use Rjds\PhpHumanize\HumanizerFactory;
+
+class RomanNumeralFormatter implements FormatterInterface
+{
+    public function format(...$args): string
+    {
+        return 'XLII';
+    }
+
+    public function getName(): string
+    {
+        return 'roman';
+    }
+}
+
+$humanizer = HumanizerFactory::create(
+    formatters: [
+        'roman' => new RomanNumeralFormatter(),
+    ]
+);
+
+echo $humanizer->roman(42); // "XLII"
+```
+
+## Override a built-in formatter
+
+You can replace built-ins by providing the same key used by the registry:
+
+```php
+use Rjds\PhpHumanize\Formatter\FormatterInterface;
+use Rjds\PhpHumanize\HumanizerFactory;
+
+class MyFileSizeFormatter implements FormatterInterface
+{
+    public function format(...$args): string
+    {
+        return 'custom-size';
+    }
+
+    public function getName(): string
+    {
+        return 'fileSize';
+    }
+}
+
+$humanizer = HumanizerFactory::create(
+    formatters: [
+        'fileSize' => new MyFileSizeFormatter(), // overrides built-in fileSize
+    ]
+);
+```
+
+For all built-in keys, see [[Built-in Formatter Names|Built-in-Formatter-Names]].
 
 ## The FormatterInterface
 
@@ -241,6 +304,10 @@ Make sure you call `register()` before using the formatter:
 $humanizer->register('myFormatter', new MyFormatter()); // Required!
 $humanizer->myFormatter($args); // Now it works
 ```
+
+With `HumanizerFactory::create()`, make sure your `formatters` array uses:
+- a non-empty string key (`'roman'`, `'fileSize'`, etc.)
+- a value that implements `FormatterInterface`
 
 ### Magic method not working
 The magic method name must match the registered name exactly:

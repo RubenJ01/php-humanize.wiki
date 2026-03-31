@@ -10,6 +10,7 @@ Human-friendly formatting helpers for sizes, rates, numbers, dates, durations, l
 - [[Duration|Duration]] / [[Time Difference|Time-Difference]]
 - [[Date Formatting|Date-Formatting]]
 - [[Custom Formatters|Custom-Formatters]]
+- [[Built-in Formatter Names|Built-in-Formatter-Names]]
 
 ## Quick example
 
@@ -45,4 +46,5 @@ echo $h->truncate('The quick brown fox jumps over the lazy dog', 20); // "The qu
 ## Next steps
 
 - If you need project-wide defaults (locale, precision, list conjunction, truncation suffix), see the main repo `README.md`.
+- If you want to override built-in formatters by key, use [[Built-in Formatter Names|Built-in-Formatter-Names]].
 
