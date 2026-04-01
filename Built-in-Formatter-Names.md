@@ -1,5 +1,3 @@
-# Built-in Formatter Names
-
 Use these keys when overriding built-in formatters via `HumanizerFactory::create(formatters: [...])` or when calling `apply()`.
 
 ## Built-in keys

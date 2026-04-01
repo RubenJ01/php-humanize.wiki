@@ -1,5 +1,3 @@
-# Custom Formatters
-
 The library supports creating custom formatters without modifying the core library. This is useful for adding domain-specific formatting, building plugins, or extending functionality.
 
 ## Choose your registration style

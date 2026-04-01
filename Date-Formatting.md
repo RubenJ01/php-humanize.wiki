@@ -1,5 +1,3 @@
-# Date Formatting
-
 Use `readableDate()` to turn a `DateTimeInterface` into a human-readable date string.
 
 ## Default Locale (`en`)

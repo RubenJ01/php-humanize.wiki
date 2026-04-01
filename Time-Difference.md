@@ -1,5 +1,3 @@
-# Time Difference
-
 Use `diffForHumans()` to format date/time differences.
 
 ```php

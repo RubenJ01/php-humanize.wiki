@@ -1,5 +1,3 @@
-# Installation
-
 Add the repository to your `composer.json` if needed:
 
 ```json

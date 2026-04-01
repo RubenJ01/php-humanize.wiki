@@ -1,5 +1,3 @@
-# Data Rate
-
 Use `dataRate()` to convert bytes per second into human-readable transfer rates.
 
 ```php

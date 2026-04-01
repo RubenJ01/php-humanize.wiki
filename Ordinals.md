@@ -1,5 +1,3 @@
-# Ordinals
-
 Use `ordinal()` to convert numbers to ordinal strings.
 
 ```php

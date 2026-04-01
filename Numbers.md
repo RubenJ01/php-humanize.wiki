@@ -1,5 +1,3 @@
-# Numbers
-
 ## Number Formatting
 
 Use `number()` to format values with locale-aware separators.

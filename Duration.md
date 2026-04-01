@@ -1,5 +1,3 @@
-# Duration
-
 Use `duration()` to format seconds as a human-readable duration.
 
 ```php

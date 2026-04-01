@@ -1,5 +1,3 @@
-# List Joining
-
 Use `joinList()` to convert arrays into natural-language lists.
 
 ```php

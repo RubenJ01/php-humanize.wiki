@@ -1,5 +1,3 @@
-# Wiki Source
-
 This folder contains wiki-compatible pages used to keep documentation split across focused topics.
 
 ## Publishing to GitHub Wiki

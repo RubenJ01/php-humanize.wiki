@@ -1,5 +1,3 @@
-# PHP Humanize Wiki
-
 Human-friendly formatting helpers for sizes, rates, numbers, dates, durations, lists, and more.
 
 ## Start here

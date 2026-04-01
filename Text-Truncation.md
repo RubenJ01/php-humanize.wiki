@@ -1,5 +1,3 @@
-# Text Truncation
-
 Use `truncate()` to shorten long text without cutting a word in half.
 
 ```php

@@ -1,5 +1,3 @@
-# Pluralization
-
 Use `pluralize()` to format quantities with correct singular/plural forms.
 
 ```php

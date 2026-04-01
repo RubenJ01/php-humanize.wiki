@@ -1,5 +1,3 @@
-# File Size
-
 Use `fileSize()` to convert bytes to human-readable units.
 
 ```php
